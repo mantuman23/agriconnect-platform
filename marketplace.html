@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Marketplace | AgriConnect</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/marketplace.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+
+            <span class="logo-icon">
+                🌱
+            </span>
+
+            <div>
+
+                <strong>
+                    AgriConnect
+                </strong>
+
+                <small>
+                    Smart Agriculture Platform
+                </small>
+
+            </div>
+
+        </a>
+
+
+        <nav class="nav-links">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="#">
+                Crops
+            </a>
+
+            <a href="marketplace.html" class="active">
+                Marketplace
+            </a>
+
+            <a href="#">
+                Farming Guides
+            </a>
+
+            <a href="#">
+                Experts
+            </a>
+
+            <a href="#">
+                Weather
+            </a>
+
+            <a href="#">
+                About Us
+            </a>
+
+        </nav>
+
+
+        <div class="nav-actions">
+
+            <button class="theme-btn">
+                ◐
+            </button>
+
+            <a href="#" class="login-btn">
+                Login
+            </a>
+
+            <a href="#" class="register-btn">
+                Register
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- MARKETPLACE HERO -->
+
+    <section class="marketplace-hero">
+
+        <div>
+
+            <span class="section-label">
+                AGRICULTURAL MARKETPLACE
+            </span>
+
+            <h1>
+                Fresh Products.
+                <span>Better Connections.</span>
+            </h1>
+
+            <p>
+                Discover quality agricultural products directly
+                from farmers and suppliers across Tanzania.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- MARKETPLACE -->
+
+    <main class="marketplace">
+
+        <!-- SEARCH -->
+
+        <div class="marketplace-search">
+
+            <div class="search-box">
+
+                <span>
+                    🔍
+                </span>
+
+                <input type="text" id="productSearch" placeholder="Search for maize, rice, beans...">
+
+            </div>
+
+        </div>
+
+
+
+        <div class="marketplace-layout">
+
+
+            <!-- FILTERS -->
+
+            <aside class="filters">
+
+                <div class="filter-header">
+
+                    <h2>
+                        Filters
+                    </h2>
+
+                    <button id="clearFilters">
+                        Clear All
+                    </button>
+
+                </div>
+
+
+                <!-- CATEGORY -->
+
+                <div class="filter-group">
+
+                    <h3>
+                        Category
+                    </h3>
+
+                    <label>
+                        <input type="checkbox" value="grains" class="category-filter">
+
+                        Grains
+                    </label>
+
+
+                    <label>
+                        <input type="checkbox" value="legumes" class="category-filter">
+
+                        Legumes
+                    </label>
+
+
+                    <label>
+                        <input type="checkbox" value="vegetables" class="category-filter">
+
+                        Vegetables
+                    </label>
+
+
+                    <label>
+                        <input type="checkbox" value="fruits" class="category-filter">
+
+                        Fruits
+                    </label>
+
+
+                    <label>
+                        <input type="checkbox" value="cash-crops" class="category-filter">
+
+                        Cash Crops
+                    </label>
+
+                </div>
+
+
+                <!-- LOCATION -->
+
+                <div class="filter-group">
+
+                    <h3>
+                        Location
+                    </h3>
+
+                    <select id="locationFilter">
+
+                        <option value="all">
+                            All Locations
+                        </option>
+
+                        <option value="dodoma">
+                            Dodoma
+                        </option>
+
+                        <option value="morogoro">
+                            Morogoro
+                        </option>
+
+                        <option value="arusha">
+                            Arusha
+                        </option>
+
+                        <option value="mbeya">
+                            Mbeya
+                        </option>
+
+                        <option value="iringa">
+                            Iringa
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- PRICE -->
+
+                <div class="filter-group">
+
+                    <h3>
+                        Price Range
+                    </h3>
+
+                    <div class="price-inputs">
+
+                        <input type="number" id="minPrice" placeholder="Min">
+
+                        <span>—</span>
+
+                        <input type="number" id="maxPrice" placeholder="Max">
+
+                    </div>
+
+                </div>
+
+
+                <!-- SELLER -->
+
+                <div class="filter-group">
+
+                    <h3>
+                        Seller Type
+                    </h3>
+
+                    <label>
+                        <input type="checkbox">
+                        Farmers
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        Suppliers
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        Cooperatives
+                    </label>
+
+                </div>
+
+            </aside>
+
+
+
+            <!-- PRODUCTS -->
+
+            <section class="products-section">
+
+                <div class="products-header">
+
+                    <div>
+
+                        <h2>
+                            Agricultural Products
+                        </h2>
+
+                        <p id="productCount">
+                            8 products available
+                        </p>
+
+                    </div>
+
+
+                    <select id="sortProducts">
+
+                        <option value="default">
+                            Sort: Recommended
+                        </option>
+
+                        <option value="low">
+                            Price: Low to High
+                        </option>
+
+                        <option value="high">
+                            Price: High to Low
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="products-grid" id="productsGrid">
+
+
+                    <!-- PRODUCT 1 -->
+
+                    <article class="market-product" data-category="grains" data-location="dodoma" data-price="1200">
+
+                        <div class="product-image">
+
+                            <img src="images/maize.jpg" alt="Maize">
+
+                            <span>
+                                Popular
+                            </span>
+
+                        </div>
+
+
+                        <div class="product-content">
+
+                            <h3>
+                                Premium Maize
+                            </h3>
+
+                            <p>
+                                🌾 High quality maize
+                            </p>
+
+                            <div class="product-location">
+                                📍 Dodoma
+                            </div>
+
+                            <div class="product-bottom">
+
+                                <strong>
+                                    TSh 1,200
+                                    <small>/kg</small>
+                                </strong>
+
+                                <a href="product.html?id=maize">
+                                    View →
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- PRODUCT 2 -->
+
+                    <article class="market-product" data-category="grains" data-location="morogoro" data-price="2500">
+
+                        <div class="product-image">
+
+                            <img src="images/rice.jpg" alt="Rice">
+
+                        </div>
+
+
+                        <div class="product-content">
+
+                            <h3>
+                                Quality Rice
+                            </h3>
+
+                            <p>
+                                🌾 Selected farm rice
+                            </p>
+
+                            <div class="product-location">
+                                📍 Morogoro
+                            </div>
+
+                            <div class="product-bottom">
+
+                                <strong>
+                                    TSh 2,500
+                                    <small>/kg</small>
+                                </strong>
+
+                                <a href="product.html?id=rice">
+                                    View →
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- PRODUCT 3 -->
+
+                    <article class="market-product" data-category="legumes" data-location="arusha" data-price="2000">
+
+                        <div class="product-image">
+
+                            <img src="images/beans.jpg" alt="Beans">
+
+                        </div>
+
+
+                        <div class="product-content">
+
+                            <h3>
+                                Red Beans
+                            </h3>
+
+                            <p>
+                                🫘 High quality beans
+                            </p>
+
+                            <div class="product-location">
+                                📍 Arusha
+                            </div>
+
+                            <div class="product-bottom">
+
+                                <strong>
+                                    TSh 2,000
+                                    <small>/kg</small>
+                                </strong>
+
+                                <a href="product.html?id=beans">
+                                    View →
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- PRODUCT 4 -->
+
+                    <article class="market-product" data-category="cash-crops" data-location="dodoma" data-price="1800">
+
+                        <div class="product-image">
+
+                            <img src="images/sunflower.jpg" alt="Sunflower">
+
+                        </div>
+
+
+                        <div class="product-content">
+
+                            <h3>
+                                Sunflower
+                            </h3>
+
+                            <p>
+                                🌻 Quality sunflower seeds
+                            </p>
+
+                            <div class="product-location">
+                                📍 Dodoma
+                            </div>
+
+                            <div class="product-bottom">
+
+                                <strong>
+                                    TSh 1,800
+                                    <small>/kg</small>
+                                </strong>
+
+                                <a href="product.html?id=sunflower">
+                                    View →
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- PRODUCT 5 -->
+
+                    <article class="market-product" data-category="vegetables" data-location="mbeya" data-price="1500">
+
+                        <div class="product-image">
+
+                            <img src="images/tomatoes.jpg" alt="Tomatoes">
+
+                        </div>
+
+
+                        <div class="product-content">
+
+                            <h3>
+                                Fresh Tomatoes
+                            </h3>
+
+                            <p>
+                                🍅 Fresh farm tomatoes
+                            </p>
+
+                            <div class="product-location">
+                                📍 Mbeya
+                            </div>
+
+                            <div class="product-bottom">
+
+                                <strong>
+                                    TSh 1,500
+                                    <small>/kg</small>
+                                </strong>
+
+                                <a href="product.html?id=tomatoes">
+                                    View →
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- PRODUCT 6 -->
+
+                    <article class="market-product" data-category="vegetables" data-location="iringa" data-price="1800">
+
+                        <div class="product-image">
+
+                            <img src="images/onions.jpg" alt="Onions">
+
+                        </div>
+
+
+                        <div class="product-content">
+
+                            <h3>
+                                Red Onions
+                            </h3>
+
+                            <p>
+                                🧅 Fresh red onions
+                            </p>
+
+                            <div class="product-location">
+                                📍 Iringa
+                            </div>
+
+                            <div class="product-bottom">
+
+                                <strong>
+                                    TSh 1,800
+                                    <small>/kg</small>
+                                </strong>
+
+                                <a href="product.html?id=onions">
+                                    View →
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- PRODUCT 7 -->
+
+                    <article class="market-product" data-category="fruits" data-location="arusha" data-price="2500">
+
+                        <div class="product-image">
+
+                            <img src="images/avocado.jpg" alt="Avocado">
+
+                        </div>
+
+
+                        <div class="product-content">
+
+                            <h3>
+                                Fresh Avocado
+                            </h3>
+
+                            <p>
+                                🥑 Fresh premium avocado
+                            </p>
+
+                            <div class="product-location">
+                                📍 Arusha
+                            </div>
+
+                            <div class="product-bottom">
+
+                                <strong>
+                                    TSh 2,500
+                                    <small>/kg</small>
+                                </strong>
+
+                                <a href="product.html?id=avocado">
+                                    View →
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- PRODUCT 8 -->
+
+                    <article class="market-product" data-category="fruits" data-location="morogoro" data-price="2200">
+
+                        <div class="product-image">
+
+                            <img src="images/banana.jpg" alt="Bananas">
+
+                        </div>
+
+
+                        <div class="product-content">
+
+                            <h3>
+                                Fresh Bananas
+                            </h3>
+
+                            <p>
+                                🍌 Naturally grown bananas
+                            </p>
+
+                            <div class="product-location">
+                                📍 Morogoro
+                            </div>
+
+                            <div class="product-bottom">
+
+                                <strong>
+                                    TSh 2,200
+                                    <small>/kg</small>
+                                </strong>
+
+                                <a href="product.html?id=banana">
+                                    View →
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="copyright">
+
+            © 2026 AgriConnect.
+            All rights reserved.
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/marketplace.js"></script>
+
+</body>
+
+</html>

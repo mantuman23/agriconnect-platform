@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | AgriConnect</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/checkout.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+
+    <!-- ==============================
+         NAVBAR
+    =============================== -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+
+            <span class="logo-icon">
+                🌱
+            </span>
+
+            <div>
+
+                <strong>
+                    AgriConnect
+                </strong>
+
+                <small>
+                    Smart Agriculture Platform
+                </small>
+
+            </div>
+
+        </a>
+
+
+        <nav class="nav-links">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="marketplace.html">
+                Marketplace
+            </a>
+
+            <a href="#">
+                Farming Guides
+            </a>
+
+            <a href="#">
+                Experts
+            </a>
+
+            <a href="#">
+                Weather
+            </a>
+
+            <a href="#">
+                About Us
+            </a>
+
+        </nav>
+
+
+        <div class="nav-actions">
+
+            <button class="theme-btn">
+                ◐
+            </button>
+
+            <a href="#" class="login-btn">
+                Login
+            </a>
+
+            <a href="#" class="register-btn">
+                Register
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ==============================
+         CHECKOUT HERO
+    =============================== -->
+
+    <section class="checkout-hero">
+
+        <span class="section-label">
+            SECURE CHECKOUT
+        </span>
+
+        <h1>
+            Complete Your
+            <span>Order.</span>
+        </h1>
+
+        <p>
+            Provide your delivery details and
+            choose your preferred payment method.
+        </p>
+
+    </section>
+
+
+
+    <!-- ==============================
+         CHECKOUT PAGE
+    =============================== -->
+
+    <main class="checkout-page">
+
+
+        <!-- ==============================
+             LEFT SIDE
+        =============================== -->
+
+        <section class="checkout-form">
+
+
+            <!-- CUSTOMER INFORMATION -->
+
+            <div class="checkout-card">
+
+                <div class="checkout-card-heading">
+
+                    <span class="checkout-number">
+                        01
+                    </span>
+
+                    <div>
+
+                        <h2>
+                            Customer Information
+                        </h2>
+
+                        <p>
+                            Tell us who will receive
+                            the order.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+
+                        <label for="fullName">
+                            Full Name
+                        </label>
+
+                        <input type="text" id="fullName" placeholder="Enter your full name" required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="phone">
+                            Phone Number
+                        </label>
+
+                        <input type="tel" id="phone" placeholder="07XX XXX XXX" required>
+
+                    </div>
+
+
+                    <div class="form-group full-width">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input type="email" id="email" placeholder="example@email.com">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- DELIVERY INFORMATION -->
+
+            <div class="checkout-card">
+
+                <div class="checkout-card-heading">
+
+                    <span class="checkout-number">
+                        02
+                    </span>
+
+                    <div>
+
+                        <h2>
+                            Delivery Information
+                        </h2>
+
+                        <p>
+                            Where should we deliver
+                            your products?
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+
+                        <label for="region">
+                            Region
+                        </label>
+
+                        <select id="region">
+
+                            <option value="">
+                                Select region
+                            </option>
+
+                            <option>
+                                Dodoma
+                            </option>
+
+                            <option>
+                                Dar es Salaam
+                            </option>
+
+                            <option>
+                                Arusha
+                            </option>
+
+                            <option>
+                                Morogoro
+                            </option>
+
+                            <option>
+                                Mbeya
+                            </option>
+
+                            <option>
+                                Iringa
+                            </option>
+
+                            <option>
+                                Mwanza
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="district">
+                            District
+                        </label>
+
+                        <input type="text" id="district" placeholder="Enter district">
+
+                    </div>
+
+
+                    <div class="form-group full-width">
+
+                        <label for="address">
+                            Delivery Address
+                        </label>
+
+                        <textarea id="address" rows="4" placeholder="Enter your detailed delivery address"></textarea>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="deliveryNotes">
+                            Delivery Notes
+                        </label>
+
+                        <input type="text" id="deliveryNotes" placeholder="Optional">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PAYMENT -->
+
+            <div class="checkout-card">
+
+                <div class="checkout-card-heading">
+
+                    <span class="checkout-number">
+                        03
+                    </span>
+
+                    <div>
+
+                        <h2>
+                            Payment Method
+                        </h2>
+
+                        <p>
+                            Choose how you would
+                            like to pay.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="payment-options">
+
+
+                    <label class="payment-option">
+
+                        <input type="radio" name="payment" value="mpesa">
+
+                        <div class="payment-icon">
+                            M
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                M-Pesa
+                            </strong>
+
+                            <span>
+                                Pay using M-Pesa
+                            </span>
+
+                        </div>
+
+                    </label>
+
+
+                    <label class="payment-option">
+
+                        <input type="radio" name="payment" value="airtel">
+
+                        <div class="payment-icon">
+                            A
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Airtel Money
+                            </strong>
+
+                            <span>
+                                Pay using Airtel Money
+                            </span>
+
+                        </div>
+
+                    </label>
+
+
+                    <label class="payment-option">
+
+                        <input type="radio" name="payment" value="tigopesa">
+
+                        <div class="payment-icon">
+                            T
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Tigo Pesa
+                            </strong>
+
+                            <span>
+                                Pay using Tigo Pesa
+                            </span>
+
+                        </div>
+
+                    </label>
+
+
+                    <label class="payment-option">
+
+                        <input type="radio" name="payment" value="bank">
+
+                        <div class="payment-icon">
+                            🏦
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Bank Transfer
+                            </strong>
+
+                            <span>
+                                Pay through bank transfer
+                            </span>
+
+                        </div>
+
+                    </label>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- TERMS -->
+
+            <div class="terms-section">
+
+                <label>
+
+                    <input type="checkbox" id="terms">
+
+                    <span>
+
+                        I agree to the
+                        <a href="#">
+                            Terms and Conditions
+                        </a>
+                        and
+                        <a href="#">
+                            Privacy Policy
+                        </a>.
+
+                    </span>
+
+                </label>
+
+            </div>
+
+
+            <button class="place-order-btn" id="placeOrderBtn">
+
+                Place Order
+                →
+
+            </button>
+
+        </section>
+
+
+
+        <!-- ==============================
+             RIGHT SIDE
+        =============================== -->
+
+        <aside class="checkout-summary">
+
+
+            <div class="summary-heading">
+
+                <h2>
+                    Your Order
+                </h2>
+
+                <a href="cart.html">
+                    Edit Cart
+                </a>
+
+            </div>
+
+
+            <!-- PRODUCTS -->
+
+            <div class="checkout-items" id="checkoutItems">
+
+                <!-- JavaScript inserts products here -->
+
+            </div>
+
+
+            <div class="checkout-divider"></div>
+
+
+            <div class="checkout-summary-row">
+
+                <span>
+                    Subtotal
+                </span>
+
+                <strong id="checkoutSubtotal">
+                    TSh 0
+                </strong>
+
+            </div>
+
+
+            <div class="checkout-summary-row">
+
+                <span>
+                    Delivery
+                </span>
+
+                <strong id="checkoutDelivery">
+                    TSh 0
+                </strong>
+
+            </div>
+
+
+            <div class="checkout-divider"></div>
+
+
+            <div class="checkout-total">
+
+                <span>
+                    Total
+                </span>
+
+                <strong id="checkoutTotal">
+                    TSh 0
+                </strong>
+
+            </div>
+
+
+            <div class="checkout-security">
+
+                🔒
+
+                <div>
+
+                    <strong>
+                        Secure Payment
+                    </strong>
+
+                    <span>
+                        Your information is protected.
+                    </span>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+    </main>
+
+
+
+    <!-- ==============================
+         FOOTER
+    =============================== -->
+
+    <footer class="footer">
+
+        <div class="copyright">
+
+            © 2026 AgriConnect.
+            All rights reserved.
+
+        </div>
+
+    </footer>
+
+
+
+    <script src="js/checkout.js"></script>
+
+</body>
+
+</html>

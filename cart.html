@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart | AgriConnect</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cart.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+
+    <!-- ==============================
+         NAVBAR
+    =============================== -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+
+            <span class="logo-icon">
+                🌱
+            </span>
+
+            <div>
+
+                <strong>
+                    AgriConnect
+                </strong>
+
+                <small>
+                    Smart Agriculture Platform
+                </small>
+
+            </div>
+
+        </a>
+
+
+        <nav class="nav-links">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="#">
+                Crops
+            </a>
+
+            <a href="marketplace.html">
+                Marketplace
+            </a>
+
+            <a href="#">
+                Farming Guides
+            </a>
+
+            <a href="#">
+                Experts
+            </a>
+
+            <a href="#">
+                Weather
+            </a>
+
+            <a href="#">
+                About Us
+            </a>
+
+        </nav>
+
+
+        <div class="nav-actions">
+
+            <button class="theme-btn">
+                ◐
+            </button>
+
+            <a href="#" class="login-btn">
+                Login
+            </a>
+
+            <a href="#" class="register-btn">
+                Register
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ==============================
+         CART HERO
+    =============================== -->
+
+    <section class="cart-hero">
+
+        <span class="section-label">
+            YOUR SHOPPING CART
+        </span>
+
+        <h1>
+            Review Your
+            <span>Products.</span>
+        </h1>
+
+        <p>
+            Check your selected agricultural products
+            before proceeding to checkout.
+        </p>
+
+    </section>
+
+
+
+    <!-- ==============================
+         CART
+    =============================== -->
+
+    <main class="cart-page">
+
+
+        <!-- LEFT SIDE -->
+
+        <section class="cart-products">
+
+            <div class="cart-section-header">
+
+                <div>
+
+                    <h2>
+                        Your Products
+                    </h2>
+
+                    <p id="cartItemCount">
+                        0 products
+                    </p>
+
+                </div>
+
+                <a href="marketplace.html">
+                    ← Continue Shopping
+                </a>
+
+            </div>
+
+
+            <!-- PRODUCTS WILL BE INSERTED HERE -->
+
+            <div class="cart-items" id="cartItems">
+
+                <!-- JavaScript will add products here -->
+
+            </div>
+
+
+            <!-- EMPTY CART -->
+
+            <div class="empty-cart" id="emptyCart">
+
+                <div class="empty-cart-icon">
+                    🛒
+                </div>
+
+                <h2>
+                    Your cart is empty
+                </h2>
+
+                <p>
+                    You haven't added any products yet.
+                    Explore our marketplace and find
+                    something you like.
+                </p>
+
+                <a href="marketplace.html" class="shop-now-btn">
+                    Browse Marketplace
+                </a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- RIGHT SIDE -->
+
+        <aside class="cart-summary">
+
+            <h2>
+                Order Summary
+            </h2>
+
+
+            <div class="summary-row">
+
+                <span>
+                    Subtotal
+                </span>
+
+                <strong id="subtotal">
+                    TSh 0
+                </strong>
+
+            </div>
+
+
+            <div class="summary-row">
+
+                <span>
+                    Delivery
+                </span>
+
+                <strong id="delivery">
+                    TSh 0
+                </strong>
+
+            </div>
+
+
+            <div class="summary-divider"></div>
+
+
+            <div class="summary-total">
+
+                <span>
+                    Total
+                </span>
+
+                <strong id="cartTotal">
+                    TSh 0
+                </strong>
+
+            </div>
+
+
+            <button class="checkout-btn" id="checkoutBtn">
+                Proceed to Checkout
+                →
+            </button>
+
+
+            <div class="secure-payment">
+
+                🔒
+
+                <div>
+
+                    <strong>
+                        Secure Checkout
+                    </strong>
+
+                    <span>
+                        Your transaction is protected.
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="payment-methods">
+
+                <small>
+                    We accept
+                </small>
+
+                <div>
+
+                    <span>
+                        M-Pesa
+                    </span>
+
+                    <span>
+                        Airtel Money
+                    </span>
+
+                    <span>
+                        Tigo Pesa
+                    </span>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+    </main>
+
+
+
+    <!-- ==============================
+         FOOTER
+    =============================== -->
+
+    <footer class="footer">
+
+        <div class="copyright">
+
+            © 2026 AgriConnect.
+            All rights reserved.
+
+        </div>
+
+    </footer>
+
+
+
+    <script src="js/cart.js"></script>
+
+</body>
+
+</html>

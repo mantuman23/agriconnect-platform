@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Order Confirmed | AgriConnect</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/order-success.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+
+    <!-- ==============================
+         NAVBAR
+    =============================== -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+
+            <span class="logo-icon">
+                🌱
+            </span>
+
+            <div>
+
+                <strong>
+                    AgriConnect
+                </strong>
+
+                <small>
+                    Smart Agriculture Platform
+                </small>
+
+            </div>
+
+        </a>
+
+
+        <nav class="nav-links">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="marketplace.html">
+                Marketplace
+            </a>
+
+            <a href="#">
+                Farming Guides
+            </a>
+
+            <a href="#">
+                Experts
+            </a>
+
+            <a href="#">
+                Weather
+            </a>
+
+            <a href="#">
+                About Us
+            </a>
+
+        </nav>
+
+
+        <div class="nav-actions">
+
+            <button class="theme-btn">
+                ◐
+            </button>
+
+            <a href="#" class="login-btn">
+                Login
+            </a>
+
+            <a href="#" class="register-btn">
+                Register
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ==============================
+         SUCCESS SECTION
+    =============================== -->
+
+    <main class="success-page">
+
+
+        <!-- SUCCESS ICON -->
+
+        <div class="success-icon">
+            ✓
+        </div>
+
+
+        <span class="success-label">
+            ORDER CONFIRMED
+        </span>
+
+
+        <h1>
+            Thank You For
+            <span>Your Order!</span>
+        </h1>
+
+
+        <p class="success-message">
+
+            Your order has been successfully placed.
+            We will contact you with updates about
+            your delivery.
+
+        </p>
+
+
+        <!-- ==============================
+             ORDER ID
+        =============================== -->
+
+        <div class="order-id-card">
+
+            <span>
+                ORDER ID
+            </span>
+
+            <strong id="orderId">
+                AGR-000000
+            </strong>
+
+        </div>
+
+
+
+        <!-- ==============================
+             ORDER DETAILS
+        =============================== -->
+
+        <section class="success-order-card">
+
+
+            <div class="success-order-header">
+
+                <div>
+
+                    <span>
+                        YOUR ORDER
+                    </span>
+
+                    <h2>
+                        Order Summary
+                    </h2>
+
+                </div>
+
+                <span class="order-status">
+                    Confirmed
+                </span>
+
+            </div>
+
+
+            <!-- PRODUCTS -->
+
+            <div class="success-products" id="successProducts">
+
+                <!-- JavaScript adds products -->
+
+            </div>
+
+
+            <!-- TOTALS -->
+
+            <div class="success-divider"></div>
+
+
+            <div class="success-summary-row">
+
+                <span>
+                    Subtotal
+                </span>
+
+                <strong id="successSubtotal">
+                    TSh 0
+                </strong>
+
+            </div>
+
+
+            <div class="success-summary-row">
+
+                <span>
+                    Delivery
+                </span>
+
+                <strong id="successDelivery">
+                    TSh 0
+                </strong>
+
+            </div>
+
+
+            <div class="success-divider"></div>
+
+
+            <div class="success-total">
+
+                <span>
+                    Total Paid
+                </span>
+
+                <strong id="successTotal">
+                    TSh 0
+                </strong>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- ==============================
+             DELIVERY INFORMATION
+        =============================== -->
+
+        <section class="delivery-card">
+
+            <div class="delivery-heading">
+
+                <span>
+                    📦
+                </span>
+
+                <div>
+
+                    <h2>
+                        Delivery Information
+                    </h2>
+
+                    <p>
+                        Your order will be delivered to:
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="delivery-details">
+
+                <div>
+
+                    <small>
+                        Customer
+                    </small>
+
+                    <strong id="customerName">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div>
+
+                    <small>
+                        Phone
+                    </small>
+
+                    <strong id="customerPhone">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div>
+
+                    <small>
+                        Location
+                    </small>
+
+                    <strong id="customerLocation">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div>
+
+                    <small>
+                        Address
+                    </small>
+
+                    <strong id="customerAddress">
+                        —
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==============================
+             ACTIONS
+        =============================== -->
+
+        <div class="success-actions">
+
+            <a href="marketplace.html" class="continue-shopping">
+                Continue Shopping
+                →
+            </a>
+
+
+            <button class="print-order" id="printOrder">
+                🖨 Print Order
+            </button>
+
+        </div>
+
+
+        <p class="support-message">
+
+            Need help with your order?
+            <a href="#">
+                Contact AgriConnect Support
+            </a>
+
+        </p>
+
+    </main>
+
+
+
+    <!-- ==============================
+         FOOTER
+    =============================== -->
+
+    <footer class="footer">
+
+        <div class="copyright">
+
+            © 2026 AgriConnect.
+            All rights reserved.
+
+        </div>
+
+    </footer>
+
+
+
+    <script src="js/order-success.js"></script>
+
+</body>
+
+</html>

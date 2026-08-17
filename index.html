@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AgriConnect | Smart Agriculture Platform</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <a href="#" class="logo">
+            <span class="logo-icon">🌱</span>
+
+            <div>
+                <strong>AgriConnect</strong>
+                <small>Smart Agriculture Platform</small>
+            </div>
+        </a>
+
+
+        <nav class="nav-links" id="navLinks">
+
+            <a href="index.html" class="logo">Home</a>
+            <a href="#crops">Crops</a>
+            <a href="marketplace.html">Marketplace</a>
+            <a href="#guides">Farming Guides</a>
+            <a href="#experts">Experts</a>
+            <a href="#weather">Weather</a>
+            <a href="#about">About Us</a>
+
+        </nav>
+
+
+        <div class="nav-actions">
+
+            <button class="theme-btn" id="themeBtn">
+                ◐
+            </button>
+
+            <a href="auth.html?mode=login" class="login-btn">
+                Login
+            </a>
+
+            <a href="auth.html?mode=register" class="register-btn">
+                Register
+            </a>
+
+        </div>
+
+
+        <button class="menu-btn" id="menuBtn">
+            ☰
+        </button>
+
+    </header>
+
+
+
+    <!-- ================= HERO ================= -->
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <div class="hero-label">
+                    ✦ SMART AGRICULTURE FOR A BETTER TOMORROW
+                </div>
+
+                <h1>
+                    Grow Better.
+                    <span>Sell Smarter.</span>
+                </h1>
+
+                <p>
+                    AgriConnect connects farmers, buyers, suppliers
+                    and agricultural experts to create opportunities,
+                    share knowledge and build a sustainable future.
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <a href="#marketplace" class="primary-btn">
+                        Explore Marketplace
+                        <span>→</span>
+                    </a>
+
+                    <button class="watch-btn">
+                        <span class="play-icon">▶</span>
+                        Watch Video
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- WEATHER CARD -->
+
+            <div class="weather-card" id="weather">
+
+                <div class="weather-header">
+                    <span>🌤️</span>
+                    <strong>Weather in Dodoma</strong>
+                    <a href="#">View all</a>
+                </div>
+
+                <div class="temperature">
+                    28°C
+                </div>
+
+                <p class="weather-status">
+                    Partly Cloudy
+                </p>
+
+                <div class="weather-details">
+
+                    <div>
+                        <small>Humidity</small>
+                        <strong>52%</strong>
+                    </div>
+
+                    <div>
+                        <small>Wind</small>
+                        <strong>16 km/h</strong>
+                    </div>
+
+                    <div>
+                        <small>Rain Chance</small>
+                        <strong>20%</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- HERO STATISTICS -->
+
+            <div class="hero-stats">
+
+                <div class="hero-stat">
+                    <span>♧</span>
+                    <div>
+                        <strong>25K+</strong>
+                        <small>Happy Farmers</small>
+                    </div>
+                </div>
+
+                <div class="hero-stat">
+                    <span>♧</span>
+                    <div>
+                        <strong>1.2M+</strong>
+                        <small>Products Sold</small>
+                    </div>
+                </div>
+
+                <div class="hero-stat">
+                    <span>♧</span>
+                    <div>
+                        <strong>320+</strong>
+                        <small>Experts</small>
+                    </div>
+                </div>
+
+                <div class="hero-stat">
+                    <span>♧</span>
+                    <div>
+                        <strong>98%</strong>
+                        <small>Satisfaction Rate</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= FEATURES ================= -->
+
+        <section class="features section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">
+                        WHAT WE OFFER
+                    </span>
+
+                    <h2>
+                        Everything Farmers Need
+                    </h2>
+                </div>
+
+                <p>
+                    Tools and services designed to make farming
+                    easier, smarter and more profitable.
+                </p>
+
+            </div>
+
+
+            <div class="feature-grid">
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">
+                        🌱
+                    </div>
+
+                    <h3>
+                        Farm Management
+                    </h3>
+
+                    <p>
+                        Manage your farms, crops, planting dates,
+                        harvests and farming activities.
+                    </p>
+
+                    <a href="#">
+                        Learn More →
+                    </a>
+
+                </article>
+
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">
+                        🛒
+                    </div>
+
+                    <h3>
+                        Marketplace
+                    </h3>
+
+                    <p>
+                        Buy and sell agricultural products directly
+                        with farmers and buyers.
+                    </p>
+
+                    <a href="#">
+                        Learn More →
+                    </a>
+
+                </article>
+
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">
+                        🌦️
+                    </div>
+
+                    <h3>
+                        Weather Information
+                    </h3>
+
+                    <p>
+                        Access real-time weather updates to help
+                        you plan and protect your crops.
+                    </p>
+
+                    <a href="#">
+                        Learn More →
+                    </a>
+
+                </article>
+
+
+                <article class="feature-card" id="experts">
+
+                    <div class="feature-icon">
+                        👨‍🔬
+                    </div>
+
+                    <h3>
+                        Expert Advice
+                    </h3>
+
+                    <p>
+                        Connect with agricultural experts and get
+                        professional advice on farming.
+                    </p>
+
+                    <a href="#">
+                        Learn More →
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= CROPS ================= -->
+
+        <section class="crops section" id="crops">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">
+                        POPULAR CROPS
+                    </span>
+
+                    <h2>
+                        Explore Top Crops
+                    </h2>
+                </div>
+
+                <a href="#" class="view-all">
+                    View All Crops →
+                </a>
+
+            </div>
+
+
+            <div class="crop-grid">
+
+                <!-- MAIZE -->
+
+                <article class="crop-card">
+
+                    <div class="crop-image">
+                        <img src="images/maize.jpg" alt="Maize">
+
+                        <span class="crop-tag">
+                            Popular
+                        </span>
+                    </div>
+
+                    <div class="crop-content">
+
+                        <h3>Maize</h3>
+
+                        <p>
+                            A staple food crop grown widely
+                            across Tanzania.
+                        </p>
+
+                        <div class="crop-bottom">
+
+                            <strong>
+                                TSh 1,200
+                                <small>/kg</small>
+                            </strong>
+
+                            <a href="#">
+                                View Details →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- RICE -->
+
+                <article class="crop-card">
+
+                    <div class="crop-image">
+                        <img src="images/rice.jpg" alt="Rice">
+                    </div>
+
+                    <div class="crop-content">
+
+                        <h3>Rice</h3>
+
+                        <p>
+                            High-quality rice from selected
+                            farms.
+                        </p>
+
+                        <div class="crop-bottom">
+
+                            <strong>
+                                TSh 2,500
+                                <small>/kg</small>
+                            </strong>
+
+                            <a href="#">
+                                View Details →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- SUNFLOWER -->
+
+                <article class="crop-card">
+
+                    <div class="crop-image">
+                        <img src="images/sunflower.jpg" alt="Sunflower">
+                    </div>
+
+                    <div class="crop-content">
+
+                        <h3>Sunflower</h3>
+
+                        <p>
+                            Perfect for oil production
+                            and animal feed.
+                        </p>
+
+                        <div class="crop-bottom">
+
+                            <strong>
+                                TSh 1,800
+                                <small>/kg</small>
+                            </strong>
+
+                            <a href="#">
+                                View Details →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- BEANS -->
+
+                <article class="crop-card">
+
+                    <div class="crop-image">
+                        <img src="images/beans.jpg" alt="Beans">
+                    </div>
+
+                    <div class="crop-content">
+
+                        <h3>Beans</h3>
+
+                        <p>
+                            High-protein crop and a great
+                            source of nutrition.
+                        </p>
+
+                        <div class="crop-bottom">
+
+                            <strong>
+                                TSh 2,000
+                                <small>/kg</small>
+                            </strong>
+
+                            <a href="#">
+                                View Details →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= IMPACT ================= -->
+
+        <section class="impact">
+
+            <div class="impact-intro">
+
+                <span>OUR IMPACT</span>
+
+                <h2>
+                    Growing Together
+                    <br>
+                    Across Tanzania
+                </h2>
+
+                <p>
+                    We are committed to transforming agriculture
+                    and improving livelihoods.
+                </p>
+
+                <a href="#" class="impact-btn">
+                    Join Our Community →
+                </a>
+
+            </div>
+
+
+            <div class="impact-stat">
+
+                <div class="impact-icon">
+                    👨‍🌾
+                </div>
+
+                <strong>25,000+</strong>
+
+                <span>Active Farmers</span>
+
+            </div>
+
+
+            <div class="impact-stat">
+
+                <div class="impact-icon">
+                    🛒
+                </div>
+
+                <strong>1.2M+</strong>
+
+                <span>Products Traded</span>
+
+            </div>
+
+
+            <div class="impact-stat">
+
+                <div class="impact-icon">
+                    👨‍🔬
+                </div>
+
+                <strong>320+</strong>
+
+                <span>Agricultural Experts</span>
+
+            </div>
+
+
+            <div class="impact-stat">
+
+                <div class="impact-icon">
+                    📍
+                </div>
+
+                <strong>30+</strong>
+
+                <span>Regions Covered</span>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= HOW IT WORKS ================= -->
+
+        <section class="how-it-works section">
+
+            <div class="center-heading">
+
+                <span class="section-label">
+                    HOW IT WORKS
+                </span>
+
+                <h2>
+                    Start Farming Smarter in 3 Simple Steps
+                </h2>
+
+            </div>
+
+
+            <div class="steps">
+
+                <div class="step">
+
+                    <div class="step-number">
+                        01
+                    </div>
+
+                    <div class="step-icon">
+                        👤
+                    </div>
+
+                    <div>
+                        <h3>
+                            Create Account
+                        </h3>
+
+                        <p>
+                            Sign up as a farmer, buyer,
+                            supplier or expert.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="step-arrow">
+                    • • • →
+                </div>
+
+
+                <div class="step">
+
+                    <div class="step-number">
+                        02
+                    </div>
+
+                    <div class="step-icon">
+                        🔎
+                    </div>
+
+                    <div>
+                        <h3>
+                            Connect & Explore
+                        </h3>
+
+                        <p>
+                            Find products, experts, farming
+                            guides and market insights.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="step-arrow">
+                    • • • →
+                </div>
+
+
+                <div class="step">
+
+                    <div class="step-number">
+                        03
+                    </div>
+
+                    <div class="step-icon">
+                        📈
+                    </div>
+
+                    <div>
+                        <h3>
+                            Grow & Succeed
+                        </h3>
+
+                        <p>
+                            Sell your products, make smarter
+                            decisions and grow your business.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= NEWSLETTER ================= -->
+
+        <section class="newsletter" id="guides">
+
+            <div>
+
+                <span>
+                    STAY UPDATED
+                </span>
+
+                <h2>
+                    Get the latest farming tips
+                    <br>
+                    and market updates
+                </h2>
+
+                <p>
+                    Join thousands of farmers and agricultural
+                    entrepreneurs.
+                </p>
+
+            </div>
+
+
+            <form id="newsletterForm">
+
+                <input type="email" id="email" placeholder="Enter your email address" required>
+
+                <button type="submit">
+                    Subscribe
+                </button>
+
+                <small>
+                    We respect your privacy. No spam, unsubscribe anytime.
+                </small>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer" id="about">
+
+        <div class="footer-grid">
+
+
+            <div class="footer-brand">
+
+                <a href="#" class="logo footer-logo">
+
+                    <span class="logo-icon">
+                        🌱
+                    </span>
+
+                    <div>
+                        <strong>AgriConnect</strong>
+                        <small>
+                            Smart Agriculture Platform
+                        </small>
+                    </div>
+
+                </a>
+
+
+                <p>
+                    Connecting farmers, buyers, suppliers
+                    and experts to build a smarter and
+                    greener future.
+                </p>
+
+
+                <div class="socials">
+
+                    <a href="#">f</a>
+                    <a href="#">𝕏</a>
+                    <a href="#">▶</a>
+                    <a href="#">◎</a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>
+                    Quick Links
+                </h3>
+
+                <a href="#">Home</a>
+                <a href="#">About Us</a>
+                <a href="#crops">Crops</a>
+                <a href="#marketplace">Marketplace</a>
+                <a href="#guides">Farming Guides</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>
+                    Resources
+                </h3>
+
+                <a href="#">Blog</a>
+                <a href="#">Weather</a>
+                <a href="#">Market Prices</a>
+                <a href="#">FAQs</a>
+                <a href="#">Support</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>
+                    Company
+                </h3>
+
+                <a href="#">About Us</a>
+                <a href="#">Contact Us</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>
+                    Contact Us
+                </h3>
+
+                <p>📞 +255 712 345 678</p>
+                <p>✉ info@agriconnect.co.tz</p>
+                <p>📍 Dodoma, Tanzania</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            © 2026 AgriConnect.
+            All rights reserved.
+
+        </div>
+
+    </footer>
+
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

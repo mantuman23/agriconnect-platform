@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Premium Maize | AgriConnect</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/product.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+
+    <!-- ==============================
+         NAVBAR
+    =============================== -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+
+            <span class="logo-icon">
+                🌱
+            </span>
+
+            <div>
+
+                <strong>
+                    AgriConnect
+                </strong>
+
+                <small>
+                    Smart Agriculture Platform
+                </small>
+
+            </div>
+
+        </a>
+
+
+        <nav class="nav-links">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="#">
+                Crops
+            </a>
+
+            <a href="marketplace.html">
+                Marketplace
+            </a>
+
+            <a href="#">
+                Farming Guides
+            </a>
+
+            <a href="#">
+                Experts
+            </a>
+
+            <a href="#">
+                Weather
+            </a>
+
+            <a href="#">
+                About Us
+            </a>
+
+        </nav>
+
+
+        <div class="nav-actions">
+
+            <button class="theme-btn">
+                ◐
+            </button>
+
+            <a href="#" class="login-btn">
+                Login
+            </a>
+
+            <a href="#" class="register-btn">
+                Register
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ==============================
+         BREADCRUMB
+    =============================== -->
+
+    <div class="breadcrumb">
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <span>
+            /
+        </span>
+
+        <a href="marketplace.html">
+            Marketplace
+        </a>
+
+        <span>
+            /
+        </span>
+
+        <strong>
+            Premium Maize
+        </strong>
+
+    </div>
+
+
+
+    <!-- ==============================
+         PRODUCT DETAILS
+    =============================== -->
+
+    <main class="product-page">
+
+
+        <!-- IMAGE SECTION -->
+
+        <section class="product-gallery">
+
+
+            <div class="main-image-container">
+
+                <button class="gallery-btn previous-btn" id="previousBtn">
+                    ‹
+                </button>
+
+
+                <img id="mainProductImage" src="images/maize.jpg" alt="Premium Maize">
+
+
+                <button class="gallery-btn next-btn" id="nextBtn">
+                    ›
+                </button>
+
+
+                <div class="image-counter" id="imageCounter">
+                    1 / 4
+                </div>
+
+            </div>
+
+
+            <!-- THUMBNAILS -->
+
+            <div class="thumbnails" id="thumbnails">
+
+
+                <button class="thumbnail active" data-index="0">
+
+                    <img src="images/maize.jpg" alt="Maize image 1">
+
+                </button>
+
+
+                <button class="thumbnail" data-index="1">
+
+                    <img src="images/maize-2.jpg" alt="Maize image 2">
+
+                </button>
+
+
+                <button class="thumbnail" data-index="2">
+
+                    <img src="images/maize-3.jpg" alt="Maize image 3">
+
+                </button>
+
+
+                <button class="thumbnail" data-index="3">
+
+                    <img src="images/maize-4.jpg" alt="Maize image 4">
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- PRODUCT INFORMATION -->
+
+        <section class="product-details">
+
+
+            <span class="product-category">
+                GRAINS
+            </span>
+
+
+            <h1>
+                Premium Maize
+            </h1>
+
+
+            <div class="product-rating">
+
+                <span class="stars">
+                    ★★★★★
+                </span>
+
+                <strong>
+                    4.8
+                </strong>
+
+                <span>
+                    (24 reviews)
+                </span>
+
+            </div>
+
+
+            <div class="product-price">
+
+                <strong>
+                    TSh 1,200
+                </strong>
+
+                <span>
+                    / kg
+                </span>
+
+            </div>
+
+
+            <div class="availability">
+
+                <span class="available-dot"></span>
+
+                <strong>
+                    In Stock
+                </strong>
+
+                <span>
+                    500 kg available
+                </span>
+
+            </div>
+
+
+            <p class="product-description">
+
+                High-quality maize sourced directly from
+                farmers in Dodoma. Carefully harvested and
+                stored to maintain freshness and quality.
+
+            </p>
+
+
+            <!-- LOCATION -->
+
+            <div class="product-info-row">
+
+                <span>
+                    📍
+                </span>
+
+                <div>
+
+                    <small>
+                        Location
+                    </small>
+
+                    <strong>
+                        Dodoma, Tanzania
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- SELLER -->
+
+            <div class="seller-card">
+
+                <div class="seller-avatar">
+                    👨‍🌾
+                </div>
+
+                <div>
+
+                    <small>
+                        Sold by
+                    </small>
+
+                    <strong>
+                        John Farm
+                    </strong>
+
+                    <span>
+                        ⭐ 4.9 Seller Rating
+                    </span>
+
+                </div>
+
+                <button>
+                    View Seller
+                </button>
+
+            </div>
+
+
+            <!-- QUANTITY -->
+
+            <div class="quantity-section">
+
+                <label>
+                    Quantity
+                </label>
+
+
+                <div class="quantity-control">
+
+                    <button id="decreaseQuantity">
+                        −
+                    </button>
+
+                    <span id="quantity">
+                        1
+                    </span>
+
+                    <button id="increaseQuantity">
+                        +
+                    </button>
+
+                </div>
+
+                <span class="quantity-unit">
+                    kg
+                </span>
+
+            </div>
+
+
+            <!-- TOTAL -->
+
+            <div class="total-price">
+
+                <span>
+                    Total
+                </span>
+
+                <strong id="totalPrice">
+                    TSh 1,200
+                </strong>
+
+            </div>
+
+
+            <!-- ACTIONS -->
+
+            <div class="product-actions">
+
+                <button class="add-cart-btn" id="addCartBtn">
+                    🛒 Add to Cart
+                </button>
+
+
+                <button class="contact-seller-btn">
+                    💬 Contact Seller
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ==============================
+         DESCRIPTION
+    =============================== -->
+
+    <section class="product-information">
+
+        <div class="information-tabs">
+
+            <button class="information-tab active">
+                Description
+            </button>
+
+            <button class="information-tab">
+                Specifications
+            </button>
+
+            <button class="information-tab">
+                Reviews
+            </button>
+
+        </div>
+
+
+        <div class="information-content">
+
+            <h2>
+                About this product
+            </h2>
+
+            <p>
+
+                This premium maize is produced by local
+                farmers in Dodoma. The crop is harvested
+                at the right maturity stage and carefully
+                handled to preserve quality.
+
+            </p>
+
+            <p>
+
+                Whether you are purchasing for household
+                consumption, animal feed or commercial
+                purposes, this product provides a reliable
+                source of quality maize.
+
+            </p>
+
+
+            <div class="specifications">
+
+                <div>
+
+                    <span>
+                        Crop Type
+                    </span>
+
+                    <strong>
+                        Maize
+                    </strong>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        Origin
+                    </span>
+
+                    <strong>
+                        Dodoma
+                    </strong>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        Availability
+                    </span>
+
+                    <strong>
+                        500 kg
+                    </strong>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        Seller Type
+                    </span>
+
+                    <strong>
+                        Farmer
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==============================
+         RELATED PRODUCTS
+    =============================== -->
+
+    <section class="related-products section">
+
+        <div class="section-heading">
+
+            <div>
+
+                <span class="section-label">
+                    YOU MAY ALSO LIKE
+                </span>
+
+                <h2>
+                    Related Products
+                </h2>
+
+            </div>
+
+        </div>
+
+
+        <div class="related-grid">
+
+
+            <article class="related-card">
+
+                <img src="images/rice.jpg" alt="Rice">
+
+                <div>
+
+                    <h3>
+                        Quality Rice
+                    </h3>
+
+                    <strong>
+                        TSh 2,500 / kg
+                    </strong>
+
+                </div>
+
+            </article>
+
+
+            <article class="related-card">
+
+                <img src="images/beans.jpg" alt="Beans">
+
+                <div>
+
+                    <h3>
+                        Red Beans
+                    </h3>
+
+                    <strong>
+                        TSh 2,000 / kg
+                    </strong>
+
+                </div>
+
+            </article>
+
+
+            <article class="related-card">
+
+                <img src="images/sunflower.jpg" alt="Sunflower">
+
+                <div>
+
+                    <h3>
+                        Sunflower
+                    </h3>
+
+                    <strong>
+                        TSh 1,800 / kg
+                    </strong>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==============================
+         FOOTER
+    =============================== -->
+
+    <footer class="footer">
+
+        <div class="copyright">
+
+            © 2026 AgriConnect.
+            All rights reserved.
+
+        </div>
+
+    </footer>
+
+
+
+    <script src="js/product.js"></script>
+
+</body>
+
+</html>

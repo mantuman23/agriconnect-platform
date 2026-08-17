@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Join AgriConnect</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+
+</head>
+
+<body class="auth-body">
+
+
+    <!-- =====================================
+         AUTHENTICATION CONTAINER
+    ====================================== -->
+
+    <main class="auth-container">
+
+
+        <!-- =====================================
+             LEFT SIDE
+        ====================================== -->
+
+        <section class="auth-visual">
+
+
+            <!-- SLIDESHOW IMAGES -->
+
+            <div class="auth-slides">
+
+                <div class="auth-slide active" style="background-image:
+                    url('images/auth-farm-1.jpg');">
+                </div>
+
+                <div class="auth-slide" style="background-image:
+                    url('images/auth-farm-2.jpg');">
+                </div>
+
+                <div class="auth-slide" style="background-image:
+                    url('images/auth-farm-3.jpg');">
+                </div>
+
+                <div class="auth-slide" style="background-image:
+                    url('images/auth-farm-4.jpg');">
+                </div>
+
+            </div>
+
+
+            <!-- DARK OVERLAY -->
+
+            <div class="auth-overlay"></div>
+
+
+            <!-- VISUAL CONTENT -->
+
+            <div class="auth-visual-content">
+
+                <a href="index.html" class="auth-logo">
+
+                    <span>
+                        🌱
+                    </span>
+
+                    <strong>
+                        AgriConnect
+                    </strong>
+
+                </a>
+
+
+                <div class="auth-message">
+
+                    <span class="auth-small-label">
+                        SMART AGRICULTURE PLATFORM
+                    </span>
+
+
+                    <h1 id="slideTitle">
+
+                        Grow Smarter.
+                        <br>
+                        Farm Better.
+
+                    </h1>
+
+
+                    <p id="slideDescription">
+
+                        Connecting farmers, buyers and
+                        agricultural opportunities through
+                        technology.
+
+                    </p>
+
+                </div>
+
+
+                <!-- SLIDE INDICATORS -->
+
+                <div class="slide-indicators">
+
+                    <button class="slide-dot active" data-slide="0">
+                    </button>
+
+                    <button class="slide-dot" data-slide="1">
+                    </button>
+
+                    <button class="slide-dot" data-slide="2">
+                    </button>
+
+                    <button class="slide-dot" data-slide="3">
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             RIGHT SIDE
+        ====================================== -->
+
+        <section class="auth-form-area">
+
+
+            <!-- =====================================
+                 REGISTER FORM
+            ====================================== -->
+
+            <div class="auth-form register-form active" id="registerForm">
+
+                <span class="form-label">
+                    JOIN AGRICONNECT
+                </span>
+
+
+                <h2>
+                    Create your
+                    <span>account.</span>
+                </h2>
+
+
+                <p class="form-description">
+
+                    Join a growing community of farmers,
+                    buyers and agricultural professionals.
+
+                </p>
+
+
+                <!-- NAME -->
+
+                <div class="auth-input">
+
+                    <label for="registerName">
+                        Full Name
+                    </label>
+
+                    <input type="text" id="registerName" placeholder="Enter your full name">
+
+                </div>
+
+
+                <!-- EMAIL -->
+
+                <div class="auth-input">
+
+                    <label for="registerEmail">
+                        Email Address
+                    </label>
+
+                    <input type="email" id="registerEmail" placeholder="Enter your email">
+
+                </div>
+
+                <div class="auth-input">
+
+                    <label for="accountType">
+                        I am joining as
+                    </label>
+
+                    <select id="accountType">
+
+                        <option value="">
+                            Select account type
+                        </option>
+
+                        <option value="buyer">
+                            Buyer
+                        </option>
+
+                        <option value="farmer">
+                            Farmer / Seller
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="auth-input">
+
+                    <label for="userLocation">
+                        Your Location
+                    </label>
+
+                    <select id="userLocation">
+
+                        <option value="">
+                            Select your region
+                        </option>
+
+                        <option value="Dodoma">
+                            Dodoma
+                        </option>
+
+                        <option value="Dar es Salaam">
+                            Dar es Salaam
+                        </option>
+
+                        <option value="Arusha">
+                            Arusha
+                        </option>
+
+                        <option value="Morogoro">
+                            Morogoro
+                        </option>
+
+                        <option value="Mbeya">
+                            Mbeya
+                        </option>
+
+                        <option value="Mwanza">
+                            Mwanza
+                        </option>
+
+                        <option value="Tanga">
+                            Tanga
+                        </option>
+
+                        <option value="Iringa">
+                            Iringa
+                        </option>
+
+                        <option value="Kilimanjaro">
+                            Kilimanjaro
+                        </option>
+
+                        <option value="Ruvuma">
+                            Ruvuma
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <!-- PASSWORD -->
+
+                <div class="auth-input">
+
+                    <label for="registerPassword">
+                        Password
+                    </label>
+
+                    <div class="password-field">
+
+                        <input type="password" id="registerPassword" placeholder="Create a password">
+
+                        <button type="button" class="password-toggle" data-target="registerPassword"
+                            aria-label="Show password">
+                            ◉
+                        </button>
+
+                    </div>
+
+
+                    <!-- PASSWORD STRENGTH -->
+
+                    <div class="password-strength">
+
+                        <div class="strength-bar">
+
+                            <span id="strengthBar"></span>
+
+                        </div>
+
+                        <span id="strengthText">
+                            Password strength
+                        </span>
+
+                    </div>
+
+
+                    <!-- PASSWORD REQUIREMENTS -->
+
+                    <div class="password-requirements">
+
+                        <p id="lengthRequirement">
+                            <span>○</span>
+                            At least 8 characters
+                        </p>
+
+                        <p id="uppercaseRequirement">
+                            <span>○</span>
+                            One uppercase letter
+                        </p>
+
+                        <p id="lowercaseRequirement">
+                            <span>○</span>
+                            One lowercase letter
+                        </p>
+
+                        <p id="numberRequirement">
+                            <span>○</span>
+                            One number
+                        </p>
+
+                        <p id="specialRequirement">
+                            <span>○</span>
+                            One special character
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CONFIRM PASSWORD -->
+
+                <div class="auth-input">
+
+                    <label for="confirmPassword">
+                        Confirm Password
+                    </label>
+
+                    <div class="password-field">
+
+                        <input type="password" id="confirmPassword" placeholder="Repeat your password">
+
+                        <button type="button" class="password-toggle" data-target="confirmPassword"
+                            aria-label="Show password">
+                            ◉
+                        </button>
+
+                    </div>
+
+
+                    <p id="passwordMatch" class="password-match"></p>
+
+                </div>
+
+
+                <!-- REGISTER BUTTON -->
+
+                <button class="auth-submit" id="registerButton">
+
+                    Create Account
+                    →
+
+                </button>
+
+
+                <!-- DIVIDER -->
+
+                <div class="auth-divider">
+
+                    <span></span>
+
+                    <small>
+                        OR
+                    </small>
+
+                    <span></span>
+
+                </div>
+
+
+                <!-- GOOGLE -->
+
+                <button class="google-btn" id="googleRegister">
+
+                    <span class="google-icon">
+                        G
+                    </span>
+
+                    Continue with Google
+
+                </button>
+
+
+                <!-- LOGIN -->
+
+                <p class="switch-auth">
+
+                    Already have an account?
+
+                    <button type="button" id="showLogin">
+                        Sign in
+                    </button>
+
+                </p>
+
+            </div>
+
+
+
+            <!-- =====================================
+                 LOGIN FORM
+            ====================================== -->
+
+            <div class="auth-form login-form" id="loginForm">
+
+                <span class="form-label">
+                    WELCOME BACK
+                </span>
+
+
+                <h2>
+                    Welcome
+                    <span>back.</span>
+                </h2>
+
+
+                <p class="form-description">
+
+                    Sign in to manage your farm,
+                    products and orders.
+
+                </p>
+
+
+                <!-- EMAIL -->
+
+                <div class="auth-input">
+
+                    <label for="loginEmail">
+                        Email Address
+                    </label>
+
+                    <input type="email" id="loginEmail" placeholder="Enter your email">
+
+                </div>
+
+
+                <!-- PASSWORD -->
+
+                <div class="auth-input">
+
+                    <label for="loginPassword">
+                        Password
+                    </label>
+
+                    <div class="password-field">
+
+                        <input type="password" id="loginPassword" placeholder="Enter your password">
+
+                        <button type="button" class="password-toggle" data-target="loginPassword">
+                            ◉
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- OPTIONS -->
+
+                <div class="login-options">
+
+                    <label>
+
+                        <input type="checkbox" id="rememberMe">
+
+                        Remember me
+
+                    </label>
+
+
+                    <a href="#">
+                        Forgot password?
+                    </a>
+
+                </div>
+
+
+                <!-- LOGIN BUTTON -->
+
+                <button class="auth-submit" id="loginButton">
+
+                    Sign In
+                    →
+
+                </button>
+
+
+                <!-- DIVIDER -->
+
+                <div class="auth-divider">
+
+                    <span></span>
+
+                    <small>
+                        OR
+                    </small>
+
+                    <span></span>
+
+                </div>
+
+
+                <!-- GOOGLE -->
+
+                <button class="google-btn" id="googleLogin">
+
+                    <span class="google-icon">
+                        G
+                    </span>
+
+                    Continue with Google
+
+                </button>
+
+
+                <!-- REGISTER -->
+
+                <p class="switch-auth">
+
+                    Don't have an account?
+
+                    <button type="button" id="showRegister">
+                        Create account
+                    </button>
+
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/auth.js"></script>
+
+</body>
+
+</html>

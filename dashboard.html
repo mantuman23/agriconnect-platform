@@ -1,0 +1,1119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | AgriConnect</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body class="dashboard-body">
+
+
+    <!-- =====================================
+         DASHBOARD
+    ====================================== -->
+
+    <div class="dashboard-layout">
+
+
+        <!-- =====================================
+             SIDEBAR
+        ====================================== -->
+
+        <aside class="dashboard-sidebar">
+
+
+            <!-- LOGO -->
+
+            <a href="index.html" class="dashboard-logo">
+
+                <span>
+                    🌱
+                </span>
+
+                <div>
+
+                    <strong>
+                        AgriConnect
+                    </strong>
+
+                    <small>
+                        Smart Agriculture
+                    </small>
+
+                </div>
+
+            </a>
+
+
+            <!-- USER -->
+
+            <div class="sidebar-user">
+
+                <div class="user-avatar" id="sidebarAvatar">
+
+                    U
+
+                </div>
+
+                <div>
+
+                    <strong id="sidebarName">
+                        User
+                    </strong>
+
+                    <small id="sidebarRole">
+                        Buyer
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <!-- NAVIGATION -->
+
+            <nav class="dashboard-nav">
+
+
+                <span class="nav-section-title">
+                    MAIN MENU
+                </span>
+
+
+                <a href="#" class="dashboard-nav-link active" data-section="overview">
+
+                    <span>▦</span>
+
+                    Dashboard
+
+                </a>
+
+
+                <a href="#" class="dashboard-nav-link" data-section="market">
+
+                    <span>📈</span>
+
+                    Market
+
+                </a>
+
+
+                <a href="#" class="dashboard-nav-link" data-section="weather">
+
+                    <span>☁</span>
+
+                    Weather
+
+                </a>
+
+
+                <a href="#" class="dashboard-nav-link" data-section="pests">
+
+                    <span>🐛</span>
+
+                    Pests & Diseases
+
+                </a>
+
+
+                <span class="nav-section-title">
+                    MY AGRICULTURE
+                </span>
+
+
+                <a href="marketplace.html" class="dashboard-nav-link">
+
+                    <span>🛒</span>
+
+                    Marketplace
+
+                </a>
+
+
+                <a href="#" class="dashboard-nav-link" data-section="orders">
+
+                    <span>📦</span>
+
+                    My Orders
+
+                </a>
+
+
+                <a href="#" class="dashboard-nav-link farmer-only" data-section="products">
+
+                    <span>🌾</span>
+
+                    My Products
+
+                </a>
+
+
+                <a href="#" class="dashboard-nav-link farmer-only" data-section="sales">
+
+                    <span>💰</span>
+
+                    Sales
+
+                </a>
+
+
+                <span class="nav-section-title">
+                    RESOURCES
+                </span>
+
+
+                <a href="#" class="dashboard-nav-link" data-section="guides">
+
+                    <span>📚</span>
+
+                    Farming Guides
+
+                </a>
+
+
+                <a href="#" class="dashboard-nav-link" data-section="profile">
+
+                    <span>👤</span>
+
+                    My Profile
+
+                </a>
+
+            </nav>
+
+
+            <!-- SIDEBAR BOTTOM -->
+
+            <div class="sidebar-bottom">
+
+                <button class="logout-btn" id="logoutButton">
+
+                    <span>
+                        ↪
+                    </span>
+
+                    Logout
+
+                </button>
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- =====================================
+             MAIN CONTENT
+        ====================================== -->
+
+        <main class="dashboard-main">
+
+
+            <!-- =====================================
+                 TOP BAR
+            ====================================== -->
+
+            <header class="dashboard-topbar">
+
+
+                <div class="mobile-menu">
+                    ☰
+                </div>
+
+
+                <div class="topbar-search">
+
+                    <span>
+                        ⌕
+                    </span>
+
+                    <input type="text" placeholder="Search products, farmers, guides...">
+
+                </div>
+
+
+                <div class="topbar-actions">
+
+
+                    <button class="notification-btn">
+
+                        🔔
+
+                        <span class="notification-dot"></span>
+
+                    </button>
+
+
+                    <div class="topbar-profile">
+
+                        <div class="topbar-avatar" id="topbarAvatar">
+                            U
+                        </div>
+
+                        <div>
+
+                            <strong id="topbarName">
+                                User
+                            </strong>
+
+                            <small id="topbarRole">
+                                Buyer
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+
+            <!-- =====================================
+                 DASHBOARD CONTENT
+            ====================================== -->
+
+            <div class="dashboard-content">
+
+
+                <!-- =================================
+                     WELCOME
+                ================================== -->
+
+                <section class="dashboard-welcome">
+
+                    <div>
+
+                        <span class="welcome-label">
+                            AGRICONNECT DASHBOARD
+                        </span>
+
+                        <h1>
+                            Good morning,
+                            <span id="welcomeName">
+                                Farmer
+                            </span>
+                            👋
+                        </h1>
+
+                        <p>
+                            Stay informed, track your
+                            agriculture and make smarter
+                            decisions.
+                        </p>
+
+                    </div>
+
+
+                    <div class="welcome-date">
+
+                        <span>
+                            TODAY
+                        </span>
+
+                        <strong id="currentDate">
+                            —
+                        </strong>
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- =================================
+                     OVERVIEW CARDS
+                ================================== -->
+
+                <section class="dashboard-stats">
+
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon green">
+                            📦
+                        </div>
+
+                        <div>
+
+                            <span>
+                                MY ORDERS
+                            </span>
+
+                            <strong id="orderCount">
+                                0
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon orange">
+                            🛒
+                        </div>
+
+                        <div>
+
+                            <span>
+                                CART ITEMS
+                            </span>
+
+                            <strong id="cartCount">
+                                0
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="stat-card farmer-stat">
+
+                        <div class="stat-icon blue">
+                            🌾
+                        </div>
+
+                        <div>
+
+                            <span>
+                                MY PRODUCTS
+                            </span>
+
+                            <strong id="productCount">
+                                0
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon purple">
+                            💰
+                        </div>
+
+                        <div>
+
+                            <span>
+                                MARKET STATUS
+                            </span>
+
+                            <strong>
+                                Active
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- =================================
+                     MAIN GRID
+                ================================== -->
+
+                <section class="dashboard-grid">
+
+
+                    <!-- =============================
+                         WEATHER
+                    ============================== -->
+
+                    <div class="dashboard-card weather-card">
+
+                        <div class="card-header">
+
+                            <div>
+
+                                <span class="card-label">
+                                    WEATHER
+                                </span>
+
+                                <h2>
+                                    Today's Conditions
+                                </h2>
+
+                            </div>
+
+                            <button>
+                                ⋮
+                            </button>
+
+                        </div>
+
+
+                        <div class="weather-main">
+
+                            <div class="weather-icon">
+                                ☁️
+                            </div>
+
+                            <div>
+
+                                <strong id="temperature">
+                                    27°C
+                                </strong>
+
+                                <span>
+                                    Partly Cloudy
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="weather-location">
+
+                            📍
+                            <span id="weatherLocation">
+                                Dodoma, Tanzania
+                            </span>
+
+                        </div>
+
+
+                        <div class="weather-details">
+
+                            <div>
+
+                                <span>
+                                    Humidity
+                                </span>
+
+                                <strong>
+                                    68%
+                                </strong>
+
+                            </div>
+
+                            <div>
+
+                                <span>
+                                    Rain Chance
+                                </span>
+
+                                <strong>
+                                    35%
+                                </strong>
+
+                            </div>
+
+                            <div>
+
+                                <span>
+                                    Wind
+                                </span>
+
+                                <strong>
+                                    12 km/h
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+                        <!-- 7 DAY FORECAST -->
+
+                        <div class="weather-forecast">
+
+                            <div class="forecast-title">
+                                7-Day Forecast
+                            </div>
+
+                            <div class="forecast-list" id="forecastList">
+
+                                <!-- JavaScript will add forecast days -->
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- =============================
+                         MARKET GRAPH
+                    ============================== -->
+
+                    <div class="dashboard-card market-card">
+
+                        <div class="card-header">
+
+                            <div>
+
+                                <span class="card-label">
+                                    MARKET INSIGHTS
+                                </span>
+
+                                <h2>
+                                    Product Prices by Region
+                                </h2>
+
+                            </div>
+
+
+                            <select id="marketProduct">
+
+                                <option value="maize">
+                                    Maize
+                                </option>
+
+                                <option value="rice">
+                                    Rice
+                                </option>
+
+                                <option value="tomatoes">
+                                    Tomatoes
+                                </option>
+
+                                <option value="potatoes">
+                                    Potatoes
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="market-chart">
+
+                            <div class="chart-y-axis">
+
+                                <span>
+                                    2,000
+                                </span>
+
+                                <span>
+                                    1,500
+                                </span>
+
+                                <span>
+                                    1,000
+                                </span>
+
+                                <span>
+                                    500
+                                </span>
+
+                                <span>
+                                    0
+                                </span>
+
+                            </div>
+
+
+                            <div class="chart-area" id="marketChart">
+
+                                <!-- JavaScript will create chart -->
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="chart-regions">
+
+                            <span>
+                                Dodoma
+                            </span>
+
+                            <span>
+                                Morogoro
+                            </span>
+
+                            <span>
+                                Arusha
+                            </span>
+
+                            <span>
+                                Mbeya
+                            </span>
+
+                            <span>
+                                Dar es Salaam
+                            </span>
+
+                        </div>
+
+                        <div class="market-summary">
+
+                            <div class="market-summary-item">
+
+                                <span>
+                                    HIGHEST PRICE
+                                </span>
+
+                                <strong id="highestPrice">
+                                    —
+                                </strong>
+
+                                <small id="highestRegion">
+                                    —
+                                </small>
+
+                            </div>
+
+
+                            <div class="market-summary-item">
+
+                                <span>
+                                    LOWEST PRICE
+                                </span>
+
+                                <strong id="lowestPrice">
+                                    —
+                                </strong>
+
+                                <small id="lowestRegion">
+                                    —
+                                </small>
+
+                            </div>
+
+
+                            <div class="market-summary-item">
+
+                                <span>
+                                    PRICE DIFFERENCE
+                                </span>
+
+                                <strong id="priceDifference">
+                                    —
+                                </strong>
+
+                                <small>
+                                    Across regions
+                                </small>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- =============================
+                         PEST ALERTS
+                    ============================== -->
+
+                    <div class="dashboard-card pest-card">
+
+                        <div class="card-header">
+
+                            <div>
+
+                                <span class="card-label">
+                                    AGRICULTURE ALERTS
+                                </span>
+
+                                <h2>
+                                    Pest & Disease Alerts
+                                </h2>
+
+                            </div>
+
+                            <a href="#">
+                                View all
+                            </a>
+
+                        </div>
+
+
+                        <div class="pest-list">
+
+
+                            <div class="pest-item high-risk">
+
+                                <div class="pest-icon">
+                                    🐛
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Fall Armyworm
+                                    </strong>
+
+                                    <span>
+                                        Maize • High risk
+                                    </span>
+
+                                </div>
+
+                                <span class="risk-badge">
+                                    High
+                                </span>
+
+                            </div>
+
+
+                            <div class="pest-item medium-risk">
+
+                                <div class="pest-icon">
+                                    🍃
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Maize Rust
+                                    </strong>
+
+                                    <span>
+                                        Maize • Monitor
+                                    </span>
+
+                                </div>
+
+                                <span class="risk-badge">
+                                    Medium
+                                </span>
+
+                            </div>
+
+
+                            <div class="pest-item low-risk">
+
+                                <div class="pest-icon">
+                                    🦠
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Tomato Blight
+                                    </strong>
+
+                                    <span>
+                                        Tomatoes • Low risk
+                                    </span>
+
+                                </div>
+
+                                <span class="risk-badge">
+                                    Low
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- =============================
+                         QUICK ACTIONS
+                    ============================== -->
+
+                    <div class="dashboard-card quick-card">
+
+                        <div class="card-header">
+
+                            <div>
+
+                                <span class="card-label">
+                                    QUICK ACTIONS
+                                </span>
+
+                                <h2>
+                                    What would you like to do?
+                                </h2>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="quick-actions">
+
+
+                            <a href="marketplace.html" class="quick-action">
+
+                                <span>
+                                    🛒
+                                </span>
+
+                                <strong>
+                                    Browse Marketplace
+                                </strong>
+
+                                <small>
+                                    Find agricultural products
+                                </small>
+
+                            </a>
+
+
+                            <a href="#" class="quick-action farmer-only">
+
+                                <span>
+                                    ➕
+                                </span>
+
+                                <strong>
+                                    Add Product
+                                </strong>
+
+                                <small>
+                                    Sell your farm products
+                                </small>
+
+                            </a>
+
+
+                            <a href="#" class="quick-action">
+
+                                <span>
+                                    📚
+                                </span>
+
+                                <strong>
+                                    Farming Guides
+                                </strong>
+
+                                <small>
+                                    Learn better farming methods
+                                </small>
+
+                            </a>
+
+
+                            <a href="#" class="quick-action">
+
+                                <span>
+                                    🌦
+                                </span>
+
+                                <strong>
+                                    Weather Forecast
+                                </strong>
+
+                                <small>
+                                    Check upcoming conditions
+                                </small>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- =================================
+                     RECENT ORDERS
+                ================================== -->
+
+                <section class="dashboard-card recent-orders">
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <span class="card-label">
+                                TRANSACTIONS
+                            </span>
+
+                            <h2>
+                                Recent Orders
+                            </h2>
+
+                        </div>
+
+                        <a href="#">
+                            View all orders →
+                        </a>
+
+                    </div>
+
+
+                    <div class="orders-table">
+
+                        <div class="order-table-head">
+
+                            <span>
+                                ORDER ID
+                            </span>
+
+                            <span>
+                                DATE
+                            </span>
+
+                            <span>
+                                ITEMS
+                            </span>
+
+                            <span>
+                                TOTAL
+                            </span>
+
+                            <span>
+                                STATUS
+                            </span>
+
+                        </div>
+
+
+                        <div id="recentOrders" class="order-table-body">
+
+                            <div class="empty-orders">
+
+                                No recent orders yet.
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- =================================
+                     FARMING GUIDES
+                ================================== -->
+
+                <section class="dashboard-card guides-card">
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <span class="card-label">
+                                LEARN & GROW
+                            </span>
+
+                            <h2>
+                                Farming Guides
+                            </h2>
+
+                        </div>
+
+                        <a href="#">
+                            Explore all →
+                        </a>
+
+                    </div>
+
+
+                    <div class="guide-grid">
+
+
+                        <a href="#" class="guide-item">
+
+                            <div class="guide-image maize-guide">
+                                🌽
+                            </div>
+
+                            <div>
+
+                                <span>
+                                    CROP GUIDE
+                                </span>
+
+                                <h3>
+                                    Growing Healthy Maize
+                                </h3>
+
+                                <p>
+                                    Learn planting,
+                                    nutrition and harvesting.
+                                </p>
+
+                            </div>
+
+                        </a>
+
+
+                        <a href="#" class="guide-item">
+
+                            <div class="guide-image pest-guide">
+                                🐛
+                            </div>
+
+                            <div>
+
+                                <span>
+                                    PEST MANAGEMENT
+                                </span>
+
+                                <h3>
+                                    Identifying Common Pests
+                                </h3>
+
+                                <p>
+                                    Protect your crops from
+                                    common agricultural pests.
+                                </p>
+
+                            </div>
+
+                        </a>
+
+
+                        <a href="#" class="guide-item">
+
+                            <div class="guide-image irrigation-guide">
+                                💧
+                            </div>
+
+                            <div>
+
+                                <span>
+                                    FARMING METHODS
+                                </span>
+
+                                <h3>
+                                    Smart Irrigation
+                                </h3>
+
+                                <p>
+                                    Improve water usage and
+                                    crop productivity.
+                                </p>
+
+                            </div>
+
+                        </a>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

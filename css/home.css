@@ -1,0 +1,795 @@
+/* ==============================
+   HERO
+============================== */
+
+.hero {
+    min-height: 650px;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    padding: 100px 6% 140px;
+
+    color: white;
+
+    background-image:
+        url("../images/farmer.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+}
+
+.hero-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(3, 18, 8, .88),
+            rgba(3, 18, 8, .45),
+            rgba(3, 18, 8, .15)
+        );
+}
+
+.hero-content {
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 650px;
+}
+
+.hero-label {
+    display: inline-block;
+
+    padding: 8px 14px;
+
+    margin-bottom: 20px;
+
+    border: 1px solid rgba(145, 220, 78, .6);
+
+    border-radius: 20px;
+
+    color: #a7e45c;
+
+    font-size: 11px;
+
+    letter-spacing: .4px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 6vw, 78px);
+
+    line-height: .98;
+
+    margin-bottom: 25px;
+
+    letter-spacing: -3px;
+}
+
+.hero h1 span {
+    display: block;
+
+    color: #8bd441;
+}
+
+.hero-content > p {
+    max-width: 550px;
+
+    color: #e0e7df;
+
+    line-height: 1.7;
+
+    font-size: 16px;
+
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+}
+
+.primary-btn {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 14px 22px;
+
+    border-radius: 30px;
+
+    background: #8bd441;
+
+    color: #16340d;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: .3s;
+}
+
+.primary-btn:hover {
+    transform: translateY(-3px);
+
+    background: #a4ed5e;
+}
+
+.watch-btn {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    border: none;
+
+    background: transparent;
+
+    color: white;
+
+    cursor: pointer;
+}
+
+.play-icon {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid white;
+
+    border-radius: 50%;
+
+    font-size: 12px;
+}
+
+
+/* ==============================
+   WEATHER CARD
+============================== */
+
+.weather-card {
+    position: absolute;
+
+    z-index: 3;
+
+    right: 6%;
+
+    bottom: 115px;
+
+    width: 260px;
+
+    padding: 20px;
+
+    border: 1px solid rgba(255,255,255,.25);
+
+    border-radius: 18px;
+
+    background: rgba(12, 35, 16, .65);
+
+    backdrop-filter: blur(15px);
+
+    box-shadow: 0 20px 50px rgba(0,0,0,.25);
+}
+
+.weather-header {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    font-size: 12px;
+}
+
+.weather-header a {
+    margin-left: auto;
+
+    color: #a6e866;
+
+    text-decoration: none;
+}
+
+.temperature {
+    margin-top: 25px;
+
+    font-size: 44px;
+
+    font-weight: bold;
+}
+
+.weather-status {
+    color: #d4ddd3;
+
+    font-size: 13px;
+
+    margin-bottom: 20px;
+}
+
+.weather-details {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    border-top: 1px solid rgba(255,255,255,.2);
+
+    padding-top: 15px;
+
+    gap: 10px;
+}
+
+.weather-details small,
+.weather-details strong {
+    display: block;
+}
+
+.weather-details small {
+    color: #aab5a9;
+
+    font-size: 9px;
+
+    margin-bottom: 5px;
+}
+
+.weather-details strong {
+    font-size: 12px;
+}
+
+
+/* ==============================
+   HERO STATISTICS
+============================== */
+
+.hero-stats {
+    position: absolute;
+
+    z-index: 3;
+
+    bottom: 25px;
+
+    left: 6%;
+
+    display: flex;
+
+    gap: 45px;
+
+    padding: 20px 25px;
+
+    border: 1px solid rgba(255,255,255,.15);
+
+    border-radius: 15px;
+
+    background: rgba(8, 30, 12, .65);
+
+    backdrop-filter: blur(10px);
+}
+
+.hero-stat {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+}
+
+.hero-stat > span {
+    color: #9ce452;
+
+    font-size: 27px;
+}
+
+.hero-stat strong,
+.hero-stat small {
+    display: block;
+}
+
+.hero-stat strong {
+    font-size: 16px;
+}
+
+.hero-stat small {
+    margin-top: 3px;
+
+    color: #b6c1b4;
+
+    font-size: 9px;
+}
+
+
+/* ==============================
+   FEATURES
+============================== */
+
+.features {
+    background: #f8faf7;
+}
+
+.feature-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 18px;
+}
+
+.feature-card {
+    padding: 30px 25px;
+
+    background: white;
+
+    border: 1px solid #e8eee5;
+
+    border-radius: 14px;
+
+    box-shadow: 0 10px 30px rgba(20,50,20,.05);
+
+    transition: .3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow: 0 20px 40px rgba(20,50,20,.1);
+}
+
+.feature-icon {
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 20px;
+
+    border-radius: 50%;
+
+    background: #e7f5dd;
+
+    font-size: 25px;
+}
+
+.feature-card h3 {
+    margin-bottom: 12px;
+
+    font-size: 18px;
+}
+
+.feature-card p {
+    min-height: 75px;
+
+    color: #697069;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+.feature-card a {
+    color: #3d812f;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    font-size: 12px;
+}
+
+
+/* ==============================
+   CROPS
+============================== */
+
+.crops {
+    background: white;
+}
+
+.crop-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 18px;
+}
+
+.crop-card {
+    overflow: hidden;
+
+    border: 1px solid #e4e9e2;
+
+    border-radius: 15px;
+
+    background: white;
+
+    transition: .3s;
+}
+
+.crop-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 15px 40px rgba(0,0,0,.1);
+}
+
+.crop-image {
+    height: 210px;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+.crop-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: .4s;
+}
+
+.crop-card:hover .crop-image img {
+    transform: scale(1.06);
+}
+
+.crop-tag {
+    position: absolute;
+
+    top: 15px;
+    left: 15px;
+
+    padding: 6px 10px;
+
+    border-radius: 20px;
+
+    background: #83ca4c;
+
+    color: #17360f;
+
+    font-size: 10px;
+
+    font-weight: bold;
+}
+
+.crop-content {
+    padding: 20px;
+}
+
+.crop-content h3 {
+    margin-bottom: 8px;
+
+    font-size: 19px;
+}
+
+.crop-content p {
+    min-height: 45px;
+
+    color: #687068;
+
+    font-size: 12px;
+
+    line-height: 1.5;
+}
+
+.crop-bottom {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    margin-top: 20px;
+
+    padding-top: 15px;
+
+    border-top: 1px solid #edf0eb;
+}
+
+.crop-bottom strong {
+    color: #2f7227;
+
+    font-size: 15px;
+}
+
+.crop-bottom small {
+    color: #707770;
+
+    font-size: 10px;
+
+    font-weight: normal;
+}
+
+.crop-bottom a {
+    color: #387c2e;
+
+    font-size: 10px;
+
+    font-weight: bold;
+
+    text-decoration: none;
+}
+
+
+/* ==============================
+   IMPACT
+============================== */
+
+.impact {
+    display: grid;
+
+    grid-template-columns: 1.4fr repeat(4, 1fr);
+
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 55px 6%;
+
+    background:
+        linear-gradient(
+            100deg,
+            #174d1b,
+            #266d26
+        );
+
+    color: white;
+}
+
+.impact-intro span {
+    color: #a5df6d;
+
+    font-size: 10px;
+
+    font-weight: bold;
+}
+
+.impact-intro h2 {
+    margin: 8px 0;
+
+    font-size: 28px;
+
+    line-height: 1.1;
+}
+
+.impact-intro p {
+    max-width: 260px;
+
+    color: #d1dfd0;
+
+    font-size: 11px;
+
+    line-height: 1.5;
+}
+
+.impact-btn {
+    display: inline-block;
+
+    margin-top: 15px;
+
+    padding: 10px 16px;
+
+    border-radius: 20px;
+
+    background: #8dd84d;
+
+    color: #173a12;
+
+    text-decoration: none;
+
+    font-size: 10px;
+
+    font-weight: bold;
+}
+
+.impact-stat {
+    padding: 10px 20px;
+
+    text-align: center;
+
+    border-left: 1px solid rgba(255,255,255,.2);
+}
+
+.impact-icon {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 10px;
+
+    border-radius: 12px;
+
+    background: rgba(145,220,90,.2);
+}
+
+.impact-stat strong {
+    display: block;
+
+    font-size: 27px;
+}
+
+.impact-stat span {
+    color: #cbd9c9;
+
+    font-size: 10px;
+}
+
+
+/* ==============================
+   HOW IT WORKS
+============================== */
+
+.how-it-works {
+    background: #f8faf7;
+}
+
+.steps {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+}
+
+.step {
+    flex: 1;
+
+    max-width: 360px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 22px;
+
+    background: white;
+
+    border: 1px solid #e4eae2;
+
+    border-radius: 15px;
+}
+
+.step-number {
+    width: 45px;
+    height: 45px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #e4f6d7;
+
+    color: #438331;
+
+    font-weight: bold;
+}
+
+.step-icon {
+    font-size: 23px;
+}
+
+.step h3 {
+    margin-bottom: 5px;
+
+    font-size: 14px;
+}
+
+.step p {
+    color: #747b74;
+
+    font-size: 10px;
+
+    line-height: 1.5;
+}
+
+.step-arrow {
+    color: #75ad61;
+
+    letter-spacing: 2px;
+}
+
+
+/* ==============================
+   NEWSLETTER
+============================== */
+
+.newsletter {
+    margin: 0 6% 80px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 40px;
+
+    padding: 45px 50px;
+
+    border-radius: 18px;
+
+    background:
+        linear-gradient(
+            100deg,
+            #123e17,
+            #246525
+        );
+
+    color: white;
+}
+
+.newsletter span {
+    color: #9ee35e;
+
+    font-size: 10px;
+
+    font-weight: bold;
+}
+
+.newsletter h2 {
+    margin: 8px 0;
+
+    font-size: 28px;
+}
+
+.newsletter p {
+    color: #cad9ca;
+
+    font-size: 11px;
+}
+
+.newsletter form {
+    width: 450px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 110px;
+
+    gap: 8px;
+}
+
+.newsletter input {
+    padding: 14px 18px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    outline: none;
+}
+
+.newsletter button {
+    border: none;
+
+    border-radius: 8px;
+
+    background: #88d04d;
+
+    color: #16380f;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.newsletter small {
+    grid-column: 1 / -1;
+
+    color: #aebbae;
+
+    font-size: 9px;
+}

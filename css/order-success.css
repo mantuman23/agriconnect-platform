@@ -1,0 +1,495 @@
+/* ========================================
+   ORDER SUCCESS PAGE
+======================================== */
+
+
+/* ========================================
+   SUCCESS PAGE
+======================================== */
+
+.success-page {
+    max-width: 850px;
+
+    margin: 0 auto;
+
+    padding: 70px 6% 100px;
+
+    text-align: center;
+}
+
+
+/* ========================================
+   SUCCESS ICON
+======================================== */
+
+.success-icon {
+    width: 75px;
+    height: 75px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 20px;
+
+    border-radius: 50%;
+
+    background: #e4f4dc;
+
+    color: #43882f;
+
+    font-size: 38px;
+
+    font-weight: bold;
+
+    box-shadow:
+        0 0 0 10px #f3f9ef;
+}
+
+
+/* ========================================
+   LABEL
+======================================== */
+
+.success-label {
+    color: #43882f;
+
+    font-size: 10px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+}
+
+
+/* ========================================
+   HEADING
+======================================== */
+
+.success-page>h1 {
+    margin: 15px 0;
+
+    font-size: 45px;
+
+    line-height: 1.05;
+
+    letter-spacing: -1.5px;
+
+    color: #202820;
+}
+
+.success-page>h1 span {
+    color: #43882f;
+}
+
+
+/* ========================================
+   MESSAGE
+======================================== */
+
+.success-message {
+    max-width: 550px;
+
+    margin: 0 auto 25px;
+
+    color: #707870;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+}
+
+
+/* ========================================
+   ORDER ID
+======================================== */
+
+.order-id-card {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 10px 16px;
+
+    margin-bottom: 30px;
+
+    border: 1px solid #dfe7dc;
+
+    border-radius: 8px;
+
+    background: #fafcf9;
+}
+
+.order-id-card span {
+    color: #858d85;
+
+    font-size: 8px;
+
+    font-weight: bold;
+
+    letter-spacing: .5px;
+}
+
+.order-id-card strong {
+    color: #3d7d32;
+
+    font-size: 11px;
+
+    letter-spacing: .5px;
+}
+
+
+/* ========================================
+   ORDER CARD
+======================================== */
+
+.success-order-card {
+    padding: 25px;
+
+    text-align: left;
+
+    border: 1px solid #e0e7dd;
+
+    border-radius: 15px;
+
+    background: white;
+
+    box-shadow:
+        0 10px 30px rgba(30, 60, 30, .06);
+}
+
+
+/* ========================================
+   ORDER HEADER
+======================================== */
+
+.success-order-header {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    padding-bottom: 20px;
+
+    border-bottom: 1px solid #edf0eb;
+}
+
+.success-order-header>div>span {
+    color: #7b837b;
+
+    font-size: 8px;
+
+    font-weight: bold;
+
+    letter-spacing: .6px;
+}
+
+.success-order-header h2 {
+    margin-top: 5px;
+
+    font-size: 19px;
+}
+
+.order-status {
+    padding: 7px 12px;
+
+    border-radius: 20px;
+
+    background: #e8f5e2;
+
+    color: #438331;
+
+    font-size: 9px;
+
+    font-weight: bold;
+}
+
+
+/* ========================================
+   PRODUCTS
+======================================== */
+
+.success-products {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+    padding: 20px 0;
+}
+
+.success-product {
+    display: grid;
+
+    grid-template-columns:
+        65px 1fr auto;
+
+    gap: 12px;
+
+    align-items: center;
+}
+
+.success-product-image {
+    width: 65px;
+    height: 60px;
+
+    overflow: hidden;
+
+    border-radius: 8px;
+}
+
+.success-product-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.success-product-info h3 {
+    margin-bottom: 5px;
+
+    font-size: 12px;
+}
+
+.success-product-info p {
+    color: #7a827a;
+
+    font-size: 9px;
+}
+
+.success-product-price {
+    color: #347628;
+
+    font-size: 11px;
+
+    font-weight: bold;
+
+    white-space: nowrap;
+}
+
+
+/* ========================================
+   DIVIDERS
+======================================== */
+
+.success-divider {
+    height: 1px;
+
+    margin: 5px 0 15px;
+
+    background: #e7ebe5;
+}
+
+
+/* ========================================
+   SUMMARY
+======================================== */
+
+.success-summary-row {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 12px;
+}
+
+.success-summary-row span {
+    color: #727a72;
+
+    font-size: 10px;
+}
+
+.success-summary-row strong {
+    color: #3d443d;
+
+    font-size: 11px;
+}
+
+.success-total {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+}
+
+.success-total span {
+    color: #3c433c;
+
+    font-size: 12px;
+
+    font-weight: bold;
+}
+
+.success-total strong {
+    color: #347628;
+
+    font-size: 22px;
+}
+
+
+/* ========================================
+   DELIVERY CARD
+======================================== */
+
+.delivery-card {
+    margin-top: 20px;
+
+    padding: 25px;
+
+    text-align: left;
+
+    border: 1px solid #e0e7dd;
+
+    border-radius: 15px;
+
+    background: white;
+}
+
+.delivery-heading {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding-bottom: 20px;
+
+    border-bottom: 1px solid #edf0eb;
+}
+
+.delivery-heading>span {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background: #e8f4e2;
+
+    font-size: 18px;
+}
+
+.delivery-heading h2 {
+    margin-bottom: 4px;
+
+    font-size: 17px;
+}
+
+.delivery-heading p {
+    color: #7a827a;
+
+    font-size: 9px;
+}
+
+.delivery-details {
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 20px;
+
+    padding-top: 20px;
+}
+
+.delivery-details small,
+.delivery-details strong {
+    display: block;
+}
+
+.delivery-details small {
+    margin-bottom: 5px;
+
+    color: #858d85;
+
+    font-size: 8px;
+}
+
+.delivery-details strong {
+    color: #394139;
+
+    font-size: 10px;
+}
+
+
+/* ========================================
+   ACTIONS
+======================================== */
+
+.success-actions {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    margin-top: 25px;
+}
+
+.continue-shopping,
+.print-order {
+    padding: 13px 20px;
+
+    border-radius: 8px;
+
+    font-size: 10px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.continue-shopping {
+    background: #43882f;
+
+    color: white;
+
+    text-decoration: none;
+}
+
+.continue-shopping:hover {
+    background: #2f6722;
+}
+
+.print-order {
+    border: 1px solid #72a368;
+
+    background: white;
+
+    color: #3d7d32;
+}
+
+.print-order:hover {
+    background: #f1f7ee;
+}
+
+
+/* ========================================
+   SUPPORT
+======================================== */
+
+.support-message {
+    margin-top: 25px;
+
+    color: #858d85;
+
+    font-size: 9px;
+}
+
+.support-message a {
+    color: #438331;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
